@@ -1,0 +1,27 @@
+{
+ "total_errors": 5876.6,
+ "same_family_frac": 0.8971173807984208,
+ "dlink4_frac": 0.5154000612599122,
+ "pairs": {
+  "Aria->iKettle2": 0.138,
+  "D-LinkSensor->D-LinkSiren": 0.143,
+  "D-LinkSensor->D-LinkWaterSensor": 0.389,
+  "D-LinkSiren->D-LinkSensor": 0.145,
+  "D-LinkSiren->D-LinkSwitch": 0.157,
+  "D-LinkSiren->D-LinkWaterSensor": 0.191,
+  "D-LinkSwitch->D-LinkSiren": 0.107,
+  "D-LinkWaterSensor->D-LinkSensor": 0.272,
+  "D-LinkWaterSensor->D-LinkSiren": 0.211,
+  "EdimaxPlug1101W->EdimaxPlug2101W": 0.217,
+  "EdimaxPlug2101W->EdimaxPlug1101W": 0.353,
+  "SmarterCoffee->iKettle2": 0.552,
+  "TP-LinkPlugHS100->TP-LinkPlugHS110": 0.561,
+  "TP-LinkPlugHS110->TP-LinkPlugHS100": 0.491,
+  "WeMoInsightSwitch->WeMoLink": 0.369,
+  "WeMoInsightSwitch->WeMoSwitch": 0.152,
+  "WeMoLink->WeMoInsightSwitch": 0.146,
+  "WeMoSwitch->WeMoInsightSwitch": 0.299,
+  "Withings->iKettle2": 0.104,
+  "iKettle2->SmarterCoffee": 0.448
+ }
+}

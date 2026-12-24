@@ -1,0 +1,232 @@
+{
+ "best_params": {
+  "hidden_size": 256,
+  "num_layers": 2,
+  "lr": 0.008807275126351374,
+  "bidirectional": false
+ },
+ "best_value": 0.6928027033036369,
+ "trials": [
+  {
+   "number": 0,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6639810465166116,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "lr": 0.0007035737028722148,
+    "bidirectional": true
+   }
+  },
+  {
+   "number": 1,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6492445462381108,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "lr": 0.0011423254155608373,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 2,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6691841883352685,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "lr": 0.003600091192911611,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 3,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6508239526514191,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.001904767808428205,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 4,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6452015789161472,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "lr": 0.0008171478915115864,
+    "bidirectional": true
+   }
+  },
+  {
+   "number": 5,
+   "state": "TrialState.PRUNED",
+   "value": 0.5851476751017002,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "lr": 0.0023101522250182378,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 6,
+   "state": "TrialState.PRUNED",
+   "value": 0.5195830963346714,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "lr": 0.0002634905974115614,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 7,
+   "state": "TrialState.PRUNED",
+   "value": 0.5762792697725823,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "lr": 0.00015998881492631506,
+    "bidirectional": true
+   }
+  },
+  {
+   "number": 8,
+   "state": "TrialState.PRUNED",
+   "value": 0.4797190292643599,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.00020794053992139315,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 9,
+   "state": "TrialState.PRUNED",
+   "value": 0.5834448094626942,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "lr": 0.00015638768526427812,
+    "bidirectional": true
+   }
+  },
+  {
+   "number": 10,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6849141129888261,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.008045564515992584,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 11,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6834026322646193,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.007924549216496707,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 12,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6928027033036369,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.008807275126351374,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 13,
+   "state": "TrialState.PRUNED",
+   "value": 0.6614598131983341,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.007977511461611192,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 14,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6799792483905301,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.0049583245313163495,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 15,
+   "state": "TrialState.COMPLETE",
+   "value": 0.673589554371558,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 1,
+    "lr": 0.009498345405211947,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 16,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6749580871273688,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.004161713773662246,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 17,
+   "state": "TrialState.PRUNED",
+   "value": 0.5956133037428812,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.00045246678565983884,
+    "bidirectional": false
+   }
+  },
+  {
+   "number": 18,
+   "state": "TrialState.PRUNED",
+   "value": 0.6557588485457649,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 1,
+    "lr": 0.0022836342295206157,
+    "bidirectional": true
+   }
+  },
+  {
+   "number": 19,
+   "state": "TrialState.PRUNED",
+   "value": 0.629314920573057,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.005321233633335025,
+    "bidirectional": false
+   }
+  }
+ ],
+ "seconds": 283.2279281616211
+}

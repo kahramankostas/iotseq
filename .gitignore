@@ -1,0 +1,9 @@
+# raw captures (download from Aalto, see README)
+data/captures_IoT-Sentinel/
+*.zip
+# model predictions / checkpoints produced by run_nn.py and run_trees.py
+runs/
+logs/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

@@ -1,0 +1,211 @@
+{
+ "best_params": {
+  "hidden_size": 512,
+  "num_layers": 2,
+  "lr": 0.009406102808250166
+ },
+ "best_value": 0.5747074559145923,
+ "trials": [
+  {
+   "number": 0,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5476879254568934,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "lr": 0.0019578897201213002
+   }
+  },
+  {
+   "number": 1,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5634128932798907,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "lr": 0.0011423254155608373
+   }
+  },
+  {
+   "number": 2,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5512541129871162,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 1,
+    "lr": 0.0046263628414755864
+   }
+  },
+  {
+   "number": 3,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5654275757778711,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.0036396393567863887
+   }
+  },
+  {
+   "number": 4,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5705928011236864,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.0006750312521595928
+   }
+  },
+  {
+   "number": 5,
+   "state": "TrialState.PRUNED",
+   "value": 0.5348893374426132,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 1,
+    "lr": 0.0017189806743319388
+   }
+  },
+  {
+   "number": 6,
+   "state": "TrialState.PRUNED",
+   "value": 0.5243194265456123,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.0007482796037620795
+   }
+  },
+  {
+   "number": 7,
+   "state": "TrialState.PRUNED",
+   "value": 0.35417383714567874,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.00018107254066631083
+   }
+  },
+  {
+   "number": 8,
+   "state": "TrialState.PRUNED",
+   "value": 0.4710936532096301,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "lr": 0.00015998881492631506
+   }
+  },
+  {
+   "number": 9,
+   "state": "TrialState.PRUNED",
+   "value": 0.49017903035611543,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.000308213164144295
+   }
+  },
+  {
+   "number": 10,
+   "state": "TrialState.PRUNED",
+   "value": 0.5233213512953736,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 3,
+    "lr": 0.0005559935601164892
+   }
+  },
+  {
+   "number": 11,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5747074559145923,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.009406102808250166
+   }
+  },
+  {
+   "number": 12,
+   "state": "TrialState.PRUNED",
+   "value": 0.5420240736765085,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.00973786503615581
+   }
+  },
+  {
+   "number": 13,
+   "state": "TrialState.PRUNED",
+   "value": 0.5180359576556959,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.00040828970217495945
+   }
+  },
+  {
+   "number": 14,
+   "state": "TrialState.PRUNED",
+   "value": 0.5137525910919782,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 3,
+    "lr": 0.0067261628921168465
+   }
+  },
+  {
+   "number": 15,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5746589835707699,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.0026039859506936593
+   }
+  },
+  {
+   "number": 16,
+   "state": "TrialState.PRUNED",
+   "value": 0.5078434289062872,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.0028752555984500124
+   }
+  },
+  {
+   "number": 17,
+   "state": "TrialState.PRUNED",
+   "value": 0.5245412934259247,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.006314813685429168
+   }
+  },
+  {
+   "number": 18,
+   "state": "TrialState.PRUNED",
+   "value": 0.5231608739559584,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.00918684307884196
+   }
+  },
+  {
+   "number": 19,
+   "state": "TrialState.COMPLETE",
+   "value": 0.571264570482761,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.0025562725395333144
+   }
+  }
+ ],
+ "seconds": 102.10538744926453
+}

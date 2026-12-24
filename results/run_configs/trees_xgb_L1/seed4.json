@@ -1,0 +1,1 @@
+{"val_f1": 0.6282145812332787, "params": {"n_estimators": 300, "max_depth": 6, "learning_rate": 0.2, "subsample": 0.8, "colsample_bytree": 0.8}, "seconds": 26.19790506362915, "cpu_latency_s": 0.004830675000002884}

@@ -1,0 +1,232 @@
+{
+ "best_params": {
+  "hidden_size": 256,
+  "num_layers": 2,
+  "kernel": 5,
+  "lr": 0.0023200275820052766
+ },
+ "best_value": 0.5951130231418702,
+ "trials": [
+  {
+   "number": 0,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5870788670152094,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0007501954443620128
+   }
+  },
+  {
+   "number": 1,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5829504022348287,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "kernel": 5,
+    "lr": 0.007098936257405904
+   }
+  },
+  {
+   "number": 2,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5798426666732517,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "kernel": 5,
+    "lr": 0.009062263471261952
+   }
+  },
+  {
+   "number": 3,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5565317466026168,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "kernel": 3,
+    "lr": 0.007750644796341917
+   }
+  },
+  {
+   "number": 4,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5303619082313712,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "kernel": 5,
+    "lr": 0.00010903843281968532
+   }
+  },
+  {
+   "number": 5,
+   "state": "TrialState.PRUNED",
+   "value": 0.5416260966684605,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "kernel": 3,
+    "lr": 0.0007482796037620795
+   }
+  },
+  {
+   "number": 6,
+   "state": "TrialState.PRUNED",
+   "value": 0.5399929017601803,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 3,
+    "kernel": 3,
+    "lr": 0.0004274218324036844
+   }
+  },
+  {
+   "number": 7,
+   "state": "TrialState.PRUNED",
+   "value": 0.5498569462023357,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 3,
+    "kernel": 5,
+    "lr": 0.00021019338091154426
+   }
+  },
+  {
+   "number": 8,
+   "state": "TrialState.PRUNED",
+   "value": 0.5241230835782663,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "kernel": 3,
+    "lr": 0.0020542778286285956
+   }
+  },
+  {
+   "number": 9,
+   "state": "TrialState.PRUNED",
+   "value": 0.5566269554604022,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "kernel": 5,
+    "lr": 0.00015566709318481196
+   }
+  },
+  {
+   "number": 10,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5897607973129723,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0024153864851343024
+   }
+  },
+  {
+   "number": 11,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5951130231418702,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0023200275820052766
+   }
+  },
+  {
+   "number": 12,
+   "state": "TrialState.PRUNED",
+   "value": 0.5455543572266952,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.002734583652324776
+   }
+  },
+  {
+   "number": 13,
+   "state": "TrialState.COMPLETE",
+   "value": 0.5949806890898519,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0026593595152265095
+   }
+  },
+  {
+   "number": 14,
+   "state": "TrialState.PRUNED",
+   "value": 0.5388223106749023,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0038899752647635513
+   }
+  },
+  {
+   "number": 15,
+   "state": "TrialState.PRUNED",
+   "value": 0.5316899524361148,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 1,
+    "kernel": 5,
+    "lr": 0.0014059373443858882
+   }
+  },
+  {
+   "number": 16,
+   "state": "TrialState.PRUNED",
+   "value": 0.5448488018856873,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.004278556071453301
+   }
+  },
+  {
+   "number": 17,
+   "state": "TrialState.PRUNED",
+   "value": 0.5451713253289273,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.0017358178890143061
+   }
+  },
+  {
+   "number": 18,
+   "state": "TrialState.PRUNED",
+   "value": 0.5314498457859078,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 1,
+    "kernel": 3,
+    "lr": 0.0010706018602307764
+   }
+  },
+  {
+   "number": 19,
+   "state": "TrialState.PRUNED",
+   "value": 0.5494603111545054,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "kernel": 5,
+    "lr": 0.004547968295825298
+   }
+  }
+ ],
+ "seconds": 102.14488291740417
+}

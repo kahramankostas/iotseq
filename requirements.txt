@@ -1,0 +1,13 @@
+# Python 3.11; install torch for your CUDA version from https://pytorch.org
+torch>=2.5
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15
+scipy>=1.11
+scikit-learn>=1.5
+xgboost>=2.0
+optuna>=4.0
+matplotlib>=3.8
+scapy>=2.5
+tqdm                # pcap2csv.py only
+seaborn             # original_version/ only

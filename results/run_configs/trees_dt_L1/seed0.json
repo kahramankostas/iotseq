@@ -1,0 +1,1 @@
+{"val_f1": 0.6362126753558497, "params": {"max_depth": 20, "min_samples_leaf": 1}, "seconds": 0.20417332649230957, "cpu_latency_s": 0.00011776950000239595}

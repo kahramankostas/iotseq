@@ -1,0 +1,1 @@
+{"val_f1": 0.6339254244116691, "params": {"n_estimators": 300, "max_features": "sqrt", "min_samples_leaf": 1}, "seconds": 23.787580013275146, "cpu_latency_s": 0.08999071199999889}

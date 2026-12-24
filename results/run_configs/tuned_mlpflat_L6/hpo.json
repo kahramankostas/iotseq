@@ -1,0 +1,211 @@
+{
+ "best_params": {
+  "hidden_size": 512,
+  "num_layers": 1,
+  "lr": 0.0025053885983086642
+ },
+ "best_value": 0.6675605559374362,
+ "trials": [
+  {
+   "number": 0,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6290234940250932,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 2,
+    "lr": 0.0019578897201213002
+   }
+  },
+  {
+   "number": 1,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6432376226988785,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "lr": 0.0011423254155608373
+   }
+  },
+  {
+   "number": 2,
+   "state": "TrialState.COMPLETE",
+   "value": 0.648207727711487,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 1,
+    "lr": 0.0046263628414755864
+   }
+  },
+  {
+   "number": 3,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6463556871986457,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.0036396393567863887
+   }
+  },
+  {
+   "number": 4,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6511584061484664,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.0006750312521595928
+   }
+  },
+  {
+   "number": 5,
+   "state": "TrialState.PRUNED",
+   "value": 0.6070384042539921,
+   "params": {
+    "hidden_size": 128,
+    "num_layers": 1,
+    "lr": 0.0017189806743319388
+   }
+  },
+  {
+   "number": 6,
+   "state": "TrialState.PRUNED",
+   "value": 0.6134562679978972,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.0007482796037620795
+   }
+  },
+  {
+   "number": 7,
+   "state": "TrialState.PRUNED",
+   "value": 0.4302721171307859,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.00018107254066631083
+   }
+  },
+  {
+   "number": 8,
+   "state": "TrialState.PRUNED",
+   "value": 0.5303153834656057,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 3,
+    "lr": 0.00015998881492631506
+   }
+  },
+  {
+   "number": 9,
+   "state": "TrialState.PRUNED",
+   "value": 0.5735735708250727,
+   "params": {
+    "hidden_size": 256,
+    "num_layers": 2,
+    "lr": 0.000308213164144295
+   }
+  },
+  {
+   "number": 10,
+   "state": "TrialState.PRUNED",
+   "value": 0.616263004176057,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 3,
+    "lr": 0.0005559935601164892
+   }
+  },
+  {
+   "number": 11,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6539270386370588,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.009475391372546044
+   }
+  },
+  {
+   "number": 12,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6524488281359475,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.00973783500102337
+   }
+  },
+  {
+   "number": 13,
+   "state": "TrialState.PRUNED",
+   "value": 0.6302174002661433,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.009164448374642704
+   }
+  },
+  {
+   "number": 14,
+   "state": "TrialState.PRUNED",
+   "value": 0.6284745364315687,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.00808974544996129
+   }
+  },
+  {
+   "number": 15,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6668973305985334,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.00441833059541525
+   }
+  },
+  {
+   "number": 16,
+   "state": "TrialState.PRUNED",
+   "value": 0.5877844572474454,
+   "params": {
+    "hidden_size": 64,
+    "num_layers": 1,
+    "lr": 0.0043084780964832954
+   }
+  },
+  {
+   "number": 17,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6675605559374362,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.0025053885983086642
+   }
+  },
+  {
+   "number": 18,
+   "state": "TrialState.COMPLETE",
+   "value": 0.6650707927094405,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 1,
+    "lr": 0.002176649187559211
+   }
+  },
+  {
+   "number": 19,
+   "state": "TrialState.PRUNED",
+   "value": 0.6322464000699315,
+   "params": {
+    "hidden_size": 512,
+    "num_layers": 2,
+    "lr": 0.003068320803902373
+   }
+  }
+ ],
+ "seconds": 99.73053121566772
+}

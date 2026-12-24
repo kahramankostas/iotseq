@@ -1,0 +1,1 @@
+{"val_f1": 0.720973597726811, "params": {"n_estimators": 300, "max_features": "sqrt", "min_samples_leaf": 1}, "seconds": 8.145896911621094}
